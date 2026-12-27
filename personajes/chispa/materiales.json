@@ -1,0 +1,39 @@
+{
+  "materiales": {
+    "pelaje":   { "nombre": "Pelaje",             "base": "#f4e6cd" },
+    "cuernos":  { "nombre": "Cuernos",            "base": "#84604a" },
+    "orejas":   { "nombre": "Interior de orejas", "base": "#dd8f7c" },
+    "nariz":    { "nombre": "Nariz",              "base": "#824c43" },
+    "cuero":    { "nombre": "Cuero",              "base": "#8a5c30" },
+    "guantes":  { "nombre": "Guantes",            "base": "#5f3829" },
+    "pantalon": { "nombre": "Pantalón",           "base": "#4a4448" },
+    "adornos":  { "nombre": "Adornos de metal",   "base": "#c9964a" },
+    "acero":    { "nombre": "Acero del martillo", "base": "#a9a49f" },
+    "yunque":   { "nombre": "Yunque",             "base": "#4d474c" },
+    "roca":     { "nombre": "Roca",               "base": "#5a2418" }
+  },
+  "piezas": {
+    "cabeza":    { "pelaje": ["#f4e6cd", "#fff7e6", "#d9b996", "#b98d6c"], "brasa": ["#ffd27a"] },
+    "ceja":      { "pelaje": ["#fff7e6"] },
+    "cuerno":    { "cuernos": ["#84604a", "#4b3328", "#a47c60"] },
+    "oreja":     { "pelaje": ["#f4e6cd", "#d9b996"], "orejas": ["#dd8f7c", "#9c4f45"] },
+    "nariz":     { "nariz": ["#824c43"] },
+    "torso":     { "pelaje": ["#f4e6cd", "#fff7e6", "#d9b996", "#b98d6c"], "pantalon": ["#4a4448", "#625a5e"] },
+    "cola":      { "pelaje": ["#f4e6cd", "#fff7e6", "#d9b996", "#b98d6c"] },
+    "ovillo":    { "pelaje": ["#f4e6cd", "#fff7e6", "#d9b996", "#b98d6c"], "brasa": ["#f2682a"] },
+    "brazo":     { "pelaje": ["#f4e6cd", "#fff7e6", "#d9b996", "#b98d6c"], "brasa": ["#f2682a"] },
+    "antebrazo": { "pelaje": ["#f4e6cd", "#fff7e6", "#d9b996", "#b98d6c"], "cuero": ["#8a5c30", "#5e3b22", "#a9723c", "#93592f"] },
+    "palma":     { "guantes": ["#5f3829", "#744838"] },
+    "dedo":      { "guantes": ["#5f3829", "#744838"] },
+    "pierna":    { "pantalon": ["#4a4448", "#625a5e"], "guantes": ["#5f3829", "#744838"], "cuero": ["#93592f"] },
+    "peto":      { "cuero": ["#8a5c30", "#5e3b22", "#a9723c"] },
+    "faldon":    { "cuero": ["#8a5c30", "#5e3b22", "#a9723c"] },
+    "cinto":     { "cuero": ["#8a5c30", "#5e3b22", "#a9723c"], "adornos": ["#c9964a", "#8f6229"] },
+    "broche":    { "adornos": ["#c9964a", "#8f6229"] },
+    "placa":     { "adornos": ["#c9964a", "#8f6229"], "brasa": ["#d9480f"] },
+    "mango":     { "cuero": ["#8a5c30", "#5e3b22", "#a9723c"], "acero": ["#a9a49f", "#7f7a78"] },
+    "mazo":      { "acero": ["#a9a49f", "#7f7a78"], "adornos": ["#c9964a", "#8f6229"] },
+    "yunque":    { "yunque": ["#4d474c", "#7a7071", "#8d807c", "#6d676b"] },
+    "roca":      { "roca": ["#5a2418"], "yunque": ["#4d474c"] }
+  }
+}

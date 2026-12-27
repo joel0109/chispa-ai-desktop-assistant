@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "deadzone_px": 28,
+  "subarc_threshold_ratio": 1.35,
+  "body_click": "ring",
+  "sectors": [
+    { "id": "voice", "angle_deg": -90, "label": "VOZ", "icon": "voice", "action": "listen",
+      "children": [
+        { "id": "write", "label": "Escribir", "actions": ["write"] },
+        { "id": "help", "label": "Qué puedo hacer", "actions": ["help"] },
+        { "id": "sitelog", "label": "Bitácora de obra", "actions": ["site_log"] },
+        { "id": "reminders", "label": "Recordatorios", "actions": ["reminders"] },
+        { "id": "hush", "label": "Callar", "actions": ["hush"] }
+      ] },
+    { "id": "eye", "angle_deg": -45, "label": "OJO / LAZO", "icon": "eye",
+      "children": [
+        { "id": "explain", "label": "Explicar", "actions": ["lasso_explain"] },
+        { "id": "translate", "label": "Traducir", "actions": ["lasso_translate"] },
+        { "id": "copy", "label": "Copiar texto", "actions": ["lasso_copy"] },
+        { "id": "window", "label": "Mirar ventana", "actions": ["look_window"] },
+        { "id": "zoom", "label": "Zoom", "actions": ["zoom"] },
+        { "id": "draw", "label": "Dibujar", "actions": ["draw"] },
+        { "id": "compare", "label": "Comparar tablas", "actions": ["compare_tables"] },
+        { "id": "delivery", "label": "Comprobar entrega", "actions": ["check_delivery"] }
+      ] },
+    { "id": "context", "angle_deg": 0, "label": "CONTEXTO", "icon": "window_tools", "dynamic_by_active_app": true,
+      "children": [
+        { "id": "cad", "label": "Civil 3D / CAD", "icon": "cad", "actions": ["unit_converter", "explain_error", "shortcuts", "review_view", "review_note"] },
+        { "id": "excel", "label": "Excel / Word", "icon": "table", "actions": ["copy_clean_table", "check_formula", "summarize_sheet", "improve_text"] },
+        { "id": "pdf", "label": "PDF / Web", "icon": "document", "actions": ["summarize", "translate_es", "extract_numbers", "copy_snippet"] },
+        { "id": "python", "label": "Python", "icon": "code", "actions": ["explain_traceback", "copy_snippet", "review_code", "lint_hint"] }
+      ] },
+    { "id": "stations", "angle_deg": 45, "label": "ESTACIONES", "icon": "stations",
+      "children": [
+        { "id": "vial", "label": "Vial", "icon": "cad", "actions": [{ "action": "station", "params": { "id": "Vial" } }] },
+        { "id": "estructuras", "label": "Estructuras", "icon": "work", "actions": [{ "action": "station", "params": { "id": "Estructuras" } }] },
+        { "id": "informes", "label": "Informes", "icon": "document", "actions": [{ "action": "station", "params": { "id": "Informes" } }] },
+        { "id": "concentrado", "label": "Concentrado", "icon": "focus", "actions": [{ "action": "station", "params": { "id": "Concentrado" } }] }
+      ] },
+    { "id": "clipboard", "angle_deg": 90, "label": "PORTAPAPELES", "icon": "clipboard",
+      "children": [
+        { "id": "history", "label": "Historial", "actions": ["clipboard_history"] },
+        { "id": "clean", "label": "Pegar limpio", "actions": ["paste_clean"] },
+        { "id": "units", "label": "Unidades", "actions": ["unit_converter"] },
+        { "id": "snippets", "label": "Fragmentos", "actions": ["snippets"] },
+        { "id": "note", "label": "Nota", "actions": ["note"] }
+      ] },
+    { "id": "claude", "angle_deg": 135, "label": "MI DÍA", "icon": "day",
+      "children": [
+        { "id": "morning", "label": "Resumen de hoy", "actions": ["morning"] },
+        { "id": "day", "label": "Mi día", "actions": ["my_day"] },
+        { "id": "reminders", "label": "Recordatorios", "actions": ["reminders"] },
+        { "id": "site_log", "label": "Bitácora de obra", "actions": ["site_log"] },
+        { "id": "help", "label": "Qué puedo hacer", "actions": ["help"] }
+      ] },
+    { "id": "pc", "angle_deg": 180, "label": "CONTROL PC", "icon": "pc",
+      "children": [
+        { "id": "up", "label": "Subir volumen", "icon": "volume_up", "actions": [{ "action": "volume", "params": { "step": "subir" } }] },
+        { "id": "down", "label": "Bajar volumen", "icon": "volume_down", "actions": [{ "action": "volume", "params": { "step": "bajar" } }] },
+        { "id": "play", "label": "Reproducir", "actions": ["media"] },
+        { "id": "pomodoro", "label": "Pomodoro", "actions": ["pomodoro"] },
+        { "id": "capture", "label": "Captura", "actions": ["capture"] },
+        { "id": "show", "label": "Proyectar", "actions": ["show"] },
+        { "id": "tab", "label": "Ir a pestaña", "actions": ["go_tab"] },
+        { "id": "downloads", "label": "Descargas", "actions": ["sort_downloads"] }
+      ] },
+    { "id": "workshop", "angle_deg": -135, "label": "TALLER", "icon": "palette",
+      "children": [
+        { "id": "skins", "label": "Trajes", "actions": ["skins"] },
+        { "id": "size", "label": "Tamaño", "icon": "size", "actions": [
+          { "action": "scale", "label": "Pequeño", "params": { "size": "S" } },
+          { "action": "scale", "label": "Mediano", "params": { "size": "M" } },
+          { "action": "scale", "label": "Grande", "params": { "size": "L" } }
+        ] },
+        { "id": "voice", "label": "Voz sí/no", "actions": ["toggle_voice"] },
+        { "id": "sfx", "label": "Sonidos sí/no", "actions": ["toggle_sfx"] },
+        { "id": "menu", "label": "Editar menú", "actions": ["edit_menu"] },
+        { "id": "sleep", "label": "Dormir", "actions": ["sleep"] }
+      ] }
+  ],
+  "stations": {
+    "Vial": { "programs": [{ "app": "Civil 3D", "zone": [0, 0, 0.6, 1] }, { "app": "Excel", "zone": [0.6, 0, 0.4, 1] }], "folders": ["Documentos"] },
+    "Estructuras": { "programs": [{ "app": "ETABS", "zone": [0, 0, 0.6, 1] }, { "app": "Excel", "zone": [0.6, 0, 0.4, 1] }], "folders": ["Documentos"] },
+    "Informes": { "programs": [{ "app": "Word", "zone": [0, 0, 0.55, 1] }, { "app": "Excel", "zone": [0.55, 0, 0.45, 1] }], "folders": ["Documentos"] },
+    "Concentrado": { "pomodoro": 25 }
+  },
+  "snippets": [
+    { "label": "Saludo de correo", "text": "Buen día, estimados. Adjunto lo solicitado." },
+    { "label": "Unidades de cálculo", "text": "Unidades: kgf, m, °C, salvo indicación contraria." }
+  ]
+}

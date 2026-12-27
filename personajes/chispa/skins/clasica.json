@@ -1,0 +1,9 @@
+{
+  "nombre": "Clásica",
+  "autor": "joel0109",
+  "luz": "#ffb347",
+  "aro": ["#ff9e2c", "#ff4d00"],
+  "brasa": ["#b8260a", "#ff7a1a", "#ffe27a"],
+  "emblema": true,
+  "dichos": ["clasica", "original", "classic"]
+}

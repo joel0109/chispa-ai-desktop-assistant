@@ -1,0 +1,13 @@
+__pycache__/
+venv/
+venv_*/
+tmp/
+bitacora/
+config.local.json
+estado.json
+recordatorios.json
+descargas_ultimo.json
+errores.log
+ganchos/ficha
+*.lnk
+entregas/

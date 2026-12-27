@@ -1,0 +1,24 @@
+{
+  "nombre": "Mi skin",
+  "autor": "",
+  "luz": "#ffb347",
+  "aro": ["#ff9e2c", "#ff4d00"],
+  "brasa": ["#b8260a", "#ff7a1a", "#ffe27a"],
+  "emblema": false,
+  "ojos": "#ed7517",
+  "hocico": "#fff6de",
+  "colores": {
+    "pelaje": "#f4e6cd",
+    "cuernos": "#84604a",
+    "orejas": "#dd8f7c",
+    "nariz": "#824c43",
+    "cuero": "#8a5c30",
+    "guantes": "#5f3829",
+    "pantalon": "#4a4448",
+    "adornos": "#c9964a",
+    "acero": "#a9a49f",
+    "yunque": "#4d474c",
+    "roca": "#5a2418"
+  },
+  "dichos": ["mi skin"]
+}

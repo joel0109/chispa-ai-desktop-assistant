@@ -1,0 +1,15 @@
+{
+  "idioma": "",
+  "usuario": "",
+  "oficio": "",
+  "personaje": "chispa",
+  "vocabulario": "",
+  "cerebro": { "motor": "", "modelo": "claude-sonnet-5-6", "modelo_chatgpt": "", "esfuerzo": "low" },
+  "python_oido": "",
+  "minutos_sueno": 4,
+  "ahorro_min": 2,
+  "charla": { "atento_s": 120, "cierre_min": 0 },
+  "pomodoro_min": 25,
+  "permisos": { "activo": false, "puerto": 5050, "espera_s": 45 },
+  "bitacora_obra": "%USERPROFILE%\\Documents\\Bitacoras"
+}

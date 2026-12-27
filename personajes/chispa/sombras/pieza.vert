@@ -1,0 +1,12 @@
+VARYING vec3 vL;
+VARYING vec3 vN;
+VARYING vec4 vC;
+VARYING vec2 vU;
+
+void MAIN() {
+    vL = VERTEX;
+    vN = NORMAL_MATRIX * NORMAL;
+    vC = COLOR;
+    vU = UV0;
+    POSITION = MODELVIEWPROJECTION_MATRIX * vec4(VERTEX, 1.0);
+}
