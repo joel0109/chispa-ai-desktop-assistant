@@ -8,6 +8,8 @@
 
 Chispa (Spanish for *spark*) is a free, open-source AI desktop assistant with a 3D body. It is not another chat tab: it floats next to your work, hears you, answers out loud and points at what it is talking about. It runs on **your own Claude or ChatGPT account**, with no extra subscription and no API key.
 
+> **It's all yours.** Add every feature you want, customize it to your taste, give it another face, voice and name.
+
 ## One companion, many jobs
 
 | It works as your… | Ask it… | What you get |
@@ -51,6 +53,18 @@ Show me the pictures after the silhouette and again at the end. Answer in Englis
 [AGENTS.md](AGENTS.md) gives your AI the parameters we used to keep Chispa light: vertices per part, frames per second for each state, and what must not be used. `verificar.py` measures those limits and takes a picture of every state, so the result is checked, not guessed.
 
 Only want new colors? Copy `personajes/chispa/skins/_plantilla.json` under another name and change the tones. You see it as soon as you save.
+
+## Add any feature you want
+
+The character is only the beginning. The whole program is open, so ask your AI for whatever you are missing:
+
+```text
+Read AGENTS.md and README.md. I want this assistant to also [describe the feature:
+what I say or click, what it should do, what I should see].
+Follow the structure and the performance limits, test it and show me it working.
+```
+
+Some ideas: control your smart lights, read your team's calendar, quiz you before an exam, watch a folder, track your habits, talk in your language. **Make it yours, it's all yours.**
 
 ## What makes it different
 
@@ -155,4 +169,4 @@ The hooks in `ganchos/` let you answer Claude Code permission requests from the 
 
 Code and character: [MIT](LICENSE). Dependencies keep their own; PySide6 and edge-tts are LGPL. Chispa is an independent project, not affiliated with Anthropic or OpenAI.
 
-**Made a character? Open an issue with its picture. We want to see it.**
+**Made a character or added a feature? Open an issue and show it. We want to see it.**

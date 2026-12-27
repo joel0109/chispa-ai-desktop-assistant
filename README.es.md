@@ -8,6 +8,8 @@
 
 Chispa es un asistente de escritorio para Windows, gratuito y de código abierto, con cuerpo en 3D. No es otra pestaña de chat: flota al lado de tu trabajo, te oye, te contesta con voz y señala aquello de lo que habla. Funciona con **tu propia cuenta de Claude o de ChatGPT**, sin otra suscripción ni clave de API.
 
+> **Es todo tuyo.** Añádele todas las funciones que quieras, personalízalo a tu gusto, ponle otra cara, otra voz y otro nombre.
+
 ## Un compañero, muchos oficios
 
 | Te sirve de… | Pídele… | Qué recibes |
@@ -44,6 +46,18 @@ Enséñame las fotos después de la silueta y al final.
 [AGENTS.md](AGENTS.md) le da a tu IA los parámetros con los que mantuvimos ligero a Chispa: vértices por pieza, cuadros por segundo en cada estado y lo que no debe usarse. `verificar.py` mide esos límites y saca una foto de cada estado, así que el resultado se comprueba.
 
 ¿Solo quieres otros colores? Copia `personajes/chispa/skins/_plantilla.json` con otro nombre y cambia los tonos. Se ve al guardar.
+
+## Añádele las funciones que quieras
+
+El personaje es solo el comienzo. El programa completo está abierto, así que pídele a tu IA lo que te falte:
+
+```text
+Lee AGENTS.md y README.es.md. Quiero que este asistente también [describe la función:
+qué digo o qué pulso, qué debe hacer y qué debo ver].
+Respeta la estructura y los límites de rendimiento, pruébalo y enséñamelo funcionando.
+```
+
+Algunas ideas: controlar las luces de tu casa, leer el calendario de tu equipo, hacerte preguntas antes de un examen, vigilar una carpeta, llevar tus hábitos, hablar en tu idioma. **Hazlo a tu gusto, es todo tuyo.**
 
 ## En qué se distingue
 
@@ -148,4 +162,4 @@ Los ganchos de `ganchos/` permiten contestar desde el asistente los permisos que
 
 Código y personaje: [MIT](LICENSE). Las dependencias conservan la suya; PySide6 y edge-tts son LGPL. Chispa es un proyecto independiente, sin relación con Anthropic ni con OpenAI.
 
-**¿Hiciste un personaje? Abre un issue con su foto. Queremos verlo.**
+**¿Hiciste un personaje o le añadiste una función? Abre un issue y enséñalo. Queremos verlo.**

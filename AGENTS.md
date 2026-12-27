@@ -126,13 +126,23 @@ Reglas que hacen posibles esos valores:
 - **Nada se calcula al arrancar.** Las mallas se generan una vez y se leen del disco.
 - **Micrófono y Whisper** se cargan al usarlos y se descargan tras `ahorro_min` minutos.
 
+## Una función nueva
+
+Si la persona pide una función y no un personaje, aquí sí puedes cambiar el programa. Lee primero cómo está hecha la más parecida.
+
+- Las órdenes habladas o escritas se reconocen en `orden_local` de `asistente.py` y en `rutinas.py`; su forma inglesa va en `idioma.py`. Lo que hacen va en un archivo de `acciones/`.
+- Lo que tarde se ejecuta con `en_hilo`, para no detener la animación. No agregues otro reloj ni procesos que queden trabajando en reposo.
+- Lo que borre, envíe o mueva algo pasa antes por `confirmar`.
+- Las claves van en el Administrador de credenciales de Windows, nunca en un archivo.
+- Al terminar, pruébala en la aplicación abierta y ejecuta `main.py --medir`: en reposo, 30 cuadros por segundo y 8 dormido.
+
 ## Idioma del programa
 
 El código escribe sus textos en español y `idioma.py` los pasa al inglés con `idiomas/en.json`. Si agregas o cambias un texto que ve la persona, añade su traducción ahí, con `{}` donde va un dato. En `personaje.json`, pon en `escucha` las palabras que activan al personaje en los dos idiomas. El ajuste `idioma` (`es` o `en`) manda sobre el idioma de Windows.
 
 ## Lo que no debes hacer
 
-- Cambiar `main.py`, `asistente.py` o `cuerpo/` para acomodar un personaje. Si falta algo en la base, dilo.
+- Cambiar `main.py`, `asistente.py` o `cuerpo/` para acomodar un personaje (para una función nueva, sí). Si falta algo en la base, dilo.
 - Escribir claves o contraseñas en archivos. La de ElevenLabs va en el Administrador de credenciales de Windows, y la pone la persona con `voz/clave.py`.
 - Activar `permisos` ni instalar los ganchos de `ganchos/` sin que la persona lo pida: responden permisos de Claude Code.
 - Decir que terminaste sin haber ejecutado `verificar.py` y mirado las fotos.
